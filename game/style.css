@@ -1,0 +1,5 @@
+html, body { margin: 0; padding: 0; background: #14231c; height: 100%; }
+body { display: flex; align-items: center; justify-content: center; font-family: Georgia, 'Times New Roman', serif; }
+#stage { position: relative; width: min(100vw, 177.78vh); }
+#worldCanvas { display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 18px 60px rgba(0,0,0,.55); background: #7fae5a; }
+#hintBar { position: absolute; left: 0; right: 0; bottom: -26px; text-align: center; color: #cfe3c2; font-size: 13px; letter-spacing: .02em; }
